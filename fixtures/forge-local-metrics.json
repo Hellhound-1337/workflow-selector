@@ -1,0 +1,36 @@
+{
+  "schema": "a07-local-metrics-v1",
+  "request": "measure local metrics",
+  "effects": [
+    "local_read"
+  ],
+  "max_units": 5,
+  "data": [
+    21,
+    -5,
+    14,
+    10
+  ],
+  "actions": [
+    {
+      "id": "sum",
+      "kind": "sum",
+      "params": {}
+    },
+    {
+      "id": "limit",
+      "kind": "range-check",
+      "params": {
+        "minimum": 0,
+        "maximum": 20
+      }
+    },
+    {
+      "id": "verify",
+      "kind": "reconcile",
+      "params": {
+        "expected_total": 40
+      }
+    }
+  ]
+}

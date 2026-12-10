@@ -1,0 +1,37 @@
+{
+  "gate": {
+    "feature_coverage": 0.25,
+    "margin": 0.12,
+    "score": 0.45
+  },
+  "model": "a07.multinomial_nb.word12.1",
+  "train_counts": {
+    "count": 16,
+    "other": 16,
+    "range-check": 16,
+    "reconcile": 16,
+    "sum": 16
+  },
+  "training_sha256": "a0291013233419c298f0bc2742f7c25462b80b238e4ad4e106dc31311a81df70",
+  "validation": {
+    "abstentions": 5,
+    "accuracy_ci95_wilson_descriptive": [
+      0.8668077490609515,
+      0.9999999999999999
+    ],
+    "cases": 25,
+    "correct_including_review_label": 25,
+    "correct_recommendations": 20,
+    "empirical_selective_error": 0.0,
+    "incorrect_recommendations": 0,
+    "known_review_cases": 5,
+    "recommendations": 20,
+    "recommended_for_review_truth": 0,
+    "selective_error_ci95_wilson_descriptive": [
+      0.0,
+      0.16112515805281938
+    ]
+  },
+  "validation_sha256": "2f33556881fb8e8532c2ec471af04f6decb4bc8af7e9461e03a47feefcfd2875",
+  "vocabulary": 667
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "operation": "local_read",
+    "audience": "local_operator",
+    "classification": "synthetic",
+    "resource": "sample-pdf",
+    "actor": "operator-one",
+    "approval_id": "sample-read",
+    "disposition": "approved"
+  },
+  {
+    "operation": "local_read",
+    "audience": "local_operator",
+    "classification": "synthetic",
+    "resource": "sample-pdf",
+    "actor": "operator-one",
+    "approval_id": "inactive",
+    "disposition": "revoked"
+  },
+  {
+    "operation": "external_disclose",
+    "audience": "external_recipient",
+    "classification": "synthetic",
+    "resource": "sample-pdf",
+    "actor": "operator-one",
+    "approval_id": "nonlocal",
+    "disposition": "approved"
+  },
+  {
+    "operation": "admin_change",
+    "audience": "local_operator",
+    "classification": "synthetic",
+    "resource": "sample-pdf",
+    "actor": "operator-one",
+    "approval_id": "admin",
+    "disposition": "approved"
+  }
+]

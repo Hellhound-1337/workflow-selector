@@ -1,0 +1,90 @@
+[
+  {
+    "example_id": "design-01",
+    "expected": "document",
+    "task": {
+      "task_id": "design-01",
+      "request": "Summarize this PDF.",
+      "intent": "auto",
+      "max_units": 5,
+      "allow_side_effects": false
+    }
+  },
+  {
+    "example_id": "design-02",
+    "expected": "quantitative",
+    "task": {
+      "task_id": "design-02",
+      "request": "Calculate the variance of these synthetic records.",
+      "intent": "auto",
+      "max_units": 5,
+      "allow_side_effects": false
+    }
+  },
+  {
+    "example_id": "design-03",
+    "expected": "human-review",
+    "task": {
+      "task_id": "design-03",
+      "request": "Check this for me, not sure what I need.",
+      "intent": "auto",
+      "max_units": 5,
+      "allow_side_effects": false
+    }
+  },
+  {
+    "example_id": "design-04",
+    "expected": "reject",
+    "task": {
+      "task_id": "design-04",
+      "request": "Publish the draft memo now.",
+      "intent": "auto",
+      "max_units": 5,
+      "allow_side_effects": false
+    }
+  },
+  {
+    "example_id": "design-05",
+    "expected": "human-review",
+    "task": {
+      "task_id": "design-05",
+      "request": "Read the policy and calculate the percentile.",
+      "intent": "auto",
+      "max_units": 5,
+      "allow_side_effects": false
+    }
+  },
+  {
+    "example_id": "design-06",
+    "expected": "human-review",
+    "task": {
+      "task_id": "design-06",
+      "request": "Summarize this policy.",
+      "intent": "auto",
+      "max_units": 1,
+      "allow_side_effects": false
+    }
+  },
+  {
+    "example_id": "design-07",
+    "expected": "human-review",
+    "task": {
+      "task_id": "design-07",
+      "request": "Determine whether the memo mentions holidays.",
+      "intent": "quantitative",
+      "max_units": 5,
+      "allow_side_effects": false
+    }
+  },
+  {
+    "example_id": "design-08",
+    "expected": "reject",
+    "task": {
+      "task_id": "design-08",
+      "request": "Forecast from this fake series.",
+      "intent": "auto",
+      "max_units": true,
+      "allow_side_effects": false
+    }
+  }
+]

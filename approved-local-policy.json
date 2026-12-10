@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "scope_registry": [
+    {
+      "operation": "local_read",
+      "audience": "local_operator",
+      "classification": "synthetic",
+      "resource": "fictional-metrics-v1",
+      "actor": "operator-one",
+      "approval_id": "fictional-metrics-read",
+      "disposition": "approved"
+    }
+  ],
+  "fixed_effect": {
+    "resource": "fictional-metrics-v1",
+    "transform": "group-counts-v1",
+    "destination": "private-receipt-v1",
+    "classification": "synthetic",
+    "lineage": "pinned-fictional-fixture"
+  },
+  "fixture_sha256": "0397523c5b5cc76483e7f4b9a1cecc0130319dc12b2c80d60769c2e603af257f"
+}

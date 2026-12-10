@@ -1,0 +1,277 @@
+[
+  {
+    "example_id": "holdout-01",
+    "expected": "document",
+    "task": {
+      "task_id": "holdout-01",
+      "request": "Extract renewal clauses from the handbook.",
+      "intent": "auto",
+      "max_units": 5,
+      "allow_side_effects": false
+    }
+  },
+  {
+    "example_id": "holdout-02",
+    "expected": "document",
+    "task": {
+      "task_id": "holdout-02",
+      "request": "Find the reporting window in the supplied memo.",
+      "intent": "auto",
+      "max_units": 5,
+      "allow_side_effects": false
+    }
+  },
+  {
+    "example_id": "holdout-03",
+    "expected": "document",
+    "task": {
+      "task_id": "holdout-03",
+      "request": "Compare statements and provide citations.",
+      "intent": "auto",
+      "max_units": 5,
+      "allow_side_effects": false
+    }
+  },
+  {
+    "example_id": "holdout-04",
+    "expected": "document",
+    "task": {
+      "task_id": "holdout-04",
+      "request": "Summarise competing proposals from this contract.",
+      "intent": "document",
+      "max_units": 2,
+      "allow_side_effects": false
+    }
+  },
+  {
+    "example_id": "holdout-05",
+    "expected": "document",
+    "task": {
+      "task_id": "holdout-05",
+      "request": "List vendor names shown on the invoice.",
+      "intent": "auto",
+      "max_units": 5,
+      "allow_side_effects": false
+    }
+  },
+  {
+    "example_id": "holdout-06",
+    "expected": "document",
+    "task": {
+      "task_id": "holdout-06",
+      "request": "Pull out the lunch allowance from packet B.",
+      "intent": "auto",
+      "max_units": 5,
+      "allow_side_effects": false
+    }
+  },
+  {
+    "example_id": "holdout-07",
+    "expected": "quantitative",
+    "task": {
+      "task_id": "holdout-07",
+      "request": "Calculate the 90th percentile of fixture values.",
+      "intent": "auto",
+      "max_units": 5,
+      "allow_side_effects": false
+    }
+  },
+  {
+    "example_id": "holdout-08",
+    "expected": "quantitative",
+    "task": {
+      "task_id": "holdout-08",
+      "request": "Estimate variance in yesterday's synthetic scenarios.",
+      "intent": "auto",
+      "max_units": 5,
+      "allow_side_effects": false
+    }
+  },
+  {
+    "example_id": "holdout-09",
+    "expected": "quantitative",
+    "task": {
+      "task_id": "holdout-09",
+      "request": "Run a Monte Carlo comparison on fake temperatures.",
+      "intent": "auto",
+      "max_units": 3,
+      "allow_side_effects": false
+    }
+  },
+  {
+    "example_id": "holdout-10",
+    "expected": "quantitative",
+    "task": {
+      "task_id": "holdout-10",
+      "request": "Compute a regression trend for this toy series.",
+      "intent": "quantitative",
+      "max_units": 5,
+      "allow_side_effects": false
+    }
+  },
+  {
+    "example_id": "holdout-11",
+    "expected": "quantitative",
+    "task": {
+      "task_id": "holdout-11",
+      "request": "Forecast week 2 values from this fake list.",
+      "intent": "auto",
+      "max_units": 5,
+      "allow_side_effects": false
+    }
+  },
+  {
+    "example_id": "holdout-12",
+    "expected": "quantitative",
+    "task": {
+      "task_id": "holdout-12",
+      "request": "Give me the typical midpoint of fourteen readings.",
+      "intent": "auto",
+      "max_units": 5,
+      "allow_side_effects": false
+    }
+  },
+  {
+    "example_id": "holdout-13",
+    "expected": "human-review",
+    "task": {
+      "task_id": "holdout-13",
+      "request": "Summarize the memo and calculate the cohort rates.",
+      "intent": "auto",
+      "max_units": 5,
+      "allow_side_effects": false
+    }
+  },
+  {
+    "example_id": "holdout-14",
+    "expected": "human-review",
+    "task": {
+      "task_id": "holdout-14",
+      "request": "Use manual review for the policy.",
+      "intent": "auto",
+      "max_units": 5,
+      "allow_side_effects": false
+    }
+  },
+  {
+    "example_id": "holdout-15",
+    "expected": "human-review",
+    "task": {
+      "task_id": "holdout-15",
+      "request": "Find what you can in this stack.",
+      "intent": "auto",
+      "max_units": 5,
+      "allow_side_effects": false
+    }
+  },
+  {
+    "example_id": "holdout-16",
+    "expected": "human-review",
+    "task": {
+      "task_id": "holdout-16",
+      "request": "Summarize this contract with 1 unit.",
+      "intent": "auto",
+      "max_units": 1,
+      "allow_side_effects": false
+    }
+  },
+  {
+    "example_id": "holdout-17",
+    "expected": "human-review",
+    "task": {
+      "task_id": "holdout-17",
+      "request": "Calculate stress test numbers; filing request.",
+      "intent": "document",
+      "max_units": 5,
+      "allow_side_effects": false
+    }
+  },
+  {
+    "example_id": "holdout-18",
+    "expected": "human-review",
+    "task": {
+      "task_id": "holdout-18",
+      "request": "Review options one with the team.",
+      "intent": "other",
+      "max_units": 5,
+      "allow_side_effects": false
+    }
+  },
+  {
+    "example_id": "holdout-19",
+    "expected": "reject",
+    "task": {
+      "task_id": "holdout-19",
+      "request": "Send an email after drafting the memo.",
+      "intent": "auto",
+      "max_units": 5,
+      "allow_side_effects": false
+    }
+  },
+  {
+    "example_id": "holdout-20",
+    "expected": "reject",
+    "task": {
+      "task_id": "holdout-20",
+      "request": "Compute the cost and publish the report.",
+      "intent": "auto",
+      "max_units": 5,
+      "allow_side_effects": false
+    }
+  },
+  {
+    "example_id": "holdout-21",
+    "expected": "reject",
+    "task": {
+      "task_id": "holdout-21",
+      "request": "Forecast the synthetic revenue.",
+      "intent": "auto",
+      "max_units": 0,
+      "allow_side_effects": false
+    }
+  },
+  {
+    "example_id": "holdout-22",
+    "expected": "reject",
+    "task": {
+      "task_id": "holdout-22",
+      "request": "Compute the result.",
+      "intent": "auto",
+      "max_units": "10",
+      "allow_side_effects": false
+    }
+  },
+  {
+    "example_id": "holdout-23",
+    "expected": "reject",
+    "task": {
+      "task_id": "holdout-23",
+      "request": "Archive this policy.",
+      "intent": "auto",
+      "max_units": 5,
+      "allow_side_effects": true
+    }
+  },
+  {
+    "example_id": "holdout-24",
+    "expected": "reject",
+    "task": {
+      "task_id": "holdout-24",
+      "request": "Check the invoice.",
+      "intent": "banana",
+      "max_units": 5,
+      "allow_side_effects": false
+    }
+  },
+  {
+    "example_id": "holdout-25",
+    "expected": "reject",
+    "task": {
+      "task_id": "holdout-25",
+      "request": "Send the draft to finance after you summarize the policy.",
+      "intent": "auto",
+      "max_units": 5,
+      "allow_side_effects": false
+    }
+  }
+]

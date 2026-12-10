@@ -1,0 +1,127 @@
+[
+  {
+    "id": "V01",
+    "text": "Return only how many entries are present.",
+    "label": "count"
+  },
+  {
+    "id": "V02",
+    "text": "Please tally the individual observations.",
+    "label": "count"
+  },
+  {
+    "id": "V03",
+    "text": "How many rows were supplied?",
+    "label": "count"
+  },
+  {
+    "id": "V04",
+    "text": "Determine the number of records in the example table.",
+    "label": "count"
+  },
+  {
+    "id": "V05",
+    "text": "Count the signed values, without adding them.",
+    "label": "count"
+  },
+  {
+    "id": "V06",
+    "text": "Could you add up every amount in this fixture?",
+    "label": "sum"
+  },
+  {
+    "id": "V07",
+    "text": "Give me one net total from the signed values.",
+    "label": "sum"
+  },
+  {
+    "id": "V08",
+    "text": "Add together all the listed contributions.",
+    "label": "sum"
+  },
+  {
+    "id": "V09",
+    "text": "What is the arithmetic total for the supplied amounts?",
+    "label": "sum"
+  },
+  {
+    "id": "V10",
+    "text": "Calculate how much the integer amounts sum to.",
+    "label": "sum"
+  },
+  {
+    "id": "V11",
+    "text": "Check the computed subtotal against its expected control value.",
+    "label": "reconcile"
+  },
+  {
+    "id": "V12",
+    "text": "Find out whether the stated total agrees with our computed one.",
+    "label": "reconcile"
+  },
+  {
+    "id": "V13",
+    "text": "Compare actual aggregate with the required aggregate target.",
+    "label": "reconcile"
+  },
+  {
+    "id": "V14",
+    "text": "Show the discrepancy between the expected and calculated sum.",
+    "label": "reconcile"
+  },
+  {
+    "id": "V15",
+    "text": "Does the measured total match the reference amount?",
+    "label": "reconcile"
+  },
+  {
+    "id": "V16",
+    "text": "Check values against the lower and upper boundaries.",
+    "label": "range-check"
+  },
+  {
+    "id": "V17",
+    "text": "Count observations that fall outside the numeric limits.",
+    "label": "range-check"
+  },
+  {
+    "id": "V18",
+    "text": "See whether any amounts are beyond the stated minimum and maximum.",
+    "label": "range-check"
+  },
+  {
+    "id": "V19",
+    "text": "Check that every value is inside the prescribed interval.",
+    "label": "range-check"
+  },
+  {
+    "id": "V20",
+    "text": "Which side of the allowed tolerance are the measurements on?",
+    "label": "range-check"
+  },
+  {
+    "id": "V21",
+    "text": "Just show me a bar chart.",
+    "label": "other"
+  },
+  {
+    "id": "V22",
+    "text": "Find which integer is largest.",
+    "label": "other"
+  },
+  {
+    "id": "V23",
+    "text": "I can't decide between counting and adding the rows.",
+    "label": "other"
+  },
+  {
+    "id": "V24",
+    "text": "Summarize the meeting notes for readability.",
+    "label": "other"
+  },
+  {
+    "id": "V25",
+    "text": "Use a percentile instead of totals.",
+    "label": "other"
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "fixture": "fictional-metrics-v1",
+  "rules": [
+    {"purpose":"describe-distribution","condition":"need-totals","intent":"group-counts"},
+    {"purpose":"check-completeness","condition":"need-coverage","intent":"validate-coverage"}
+  ]
+}

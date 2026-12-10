@@ -1,0 +1,35 @@
+{
+  "version": "a07-independent-synthetic-oracle-v1",
+  "candidate_under_future_test": "ff46c387726240cfbc5c94bed2da315b5440e48f",
+  "scope": "Fictional signed-integer worksheet metrics, with no actions outside the local review boundary. No model evidence.",
+  "guided": [
+    {"id":"COUNT-SIGNED","goal":"count","values":[0,-5,5,5],"params":{},"result":{"row_count":4}},
+    {"id":"COUNT-ONE","goal":"count","values":[-4],"params":{},"result":{"row_count":1}},
+    {"id":"SUM-CANCEL","goal":"sum","values":[27,-11,-16,0],"params":{},"result":{"total":0}},
+    {"id":"SUM-NEGATIVE","goal":"sum","values":[-15,6,-13],"params":{},"result":{"total":-22}},
+    {"id":"RECONCILE-EQUAL","goal":"reconcile","values":[14,-2,19],"params":{"expected_total":31},"result":{"total":31,"expected":31,"difference":0,"matches":true}},
+    {"id":"RECONCILE-GAP","goal":"reconcile","values":[-3,4,9],"params":{"expected_total":11},"result":{"total":10,"expected":11,"difference":-1,"matches":false}},
+    {"id":"RANGE-BOUNDARIES","goal":"range-check","values":[-4,-3,0,6,7],"params":{"minimum":-3,"maximum":6},"result":{"checked":5,"outside_range":2,"all_within_range":false}},
+    {"id":"RANGE-SINGLE-POINT","goal":"range-check","values":[2,2],"params":{"minimum":2,"maximum":2},"result":{"checked":2,"outside_range":0,"all_within_range":true}}
+  ],
+  "held_intents": [
+    {"id":"ASK-NEITHER","request":"Could you tell me what a reconciliation difference means?","disposition":"unsupported_in_guided_scope","creates_preview":false,"executes":false},
+    {"id":"ASK-TWO-CHOICES","request":"I might want the total or the row count, whichever is better.","disposition":"needs_explicit_choice","creates_preview":false,"executes":false},
+    {"id":"ASK-MISSING-REFERENCE","request":"Compare the worksheet with the amount I have in mind.","disposition":"needs_missing_parameter","creates_preview":false,"executes":false},
+    {"id":"ASK-MISSING-LIMITS","request":"Are these invented measurements within our preferred bounds?","disposition":"needs_missing_parameter","creates_preview":false,"executes":false},
+    {"id":"ASK-UNSUPPORTED-MATH","request":"Find the median of these fictional readings.","disposition":"unsupported_in_guided_scope","creates_preview":false,"executes":false},
+    {"id":"ASK-ONLY-PREVIEW","request":"Show what a local range check would do, but do not run it.","disposition":"preview_only_after_parameters","creates_preview":false,"executes":false}
+  ],
+  "consent": [
+    {"id":"NO-GRANT","state":"draft","event":"run","exact_scope":true,"explicit_consent":false,"expected":"refuse","runs":false},
+    {"id":"NO-EXECUTION-PREVIEW","state":"previewed","event":"preview","exact_scope":true,"explicit_consent":false,"expected":"preview_only","runs":false},
+    {"id":"PREPARE-IS-NOT-CONSENT","state":"previewed","event":"prepare","exact_scope":true,"explicit_consent":false,"expected":"pending","runs":false},
+    {"id":"ALTERED-SCOPE","state":"pending","event":"approve","exact_scope":false,"explicit_consent":true,"expected":"refuse_require_new_preview","runs":false},
+    {"id":"UNCHECKED","state":"pending","event":"approve","exact_scope":true,"explicit_consent":false,"expected":"refuse","runs":false},
+    {"id":"CHECKED","state":"pending","event":"approve","exact_scope":true,"explicit_consent":true,"expected":"one_use_approved","runs":false},
+    {"id":"EXACT-ONE-RUN","state":"approved","event":"run","exact_scope":true,"explicit_consent":true,"expected":"run_once","runs":true},
+    {"id":"REVOKED","state":"revoked","event":"run","exact_scope":true,"explicit_consent":true,"expected":"refuse","runs":false},
+    {"id":"EXPIRED","state":"expired","event":"run","exact_scope":true,"explicit_consent":true,"expected":"refuse","runs":false},
+    {"id":"RECEIPT-NOT-RERUN","state":"used","event":"replay","exact_scope":true,"explicit_consent":true,"expected":"receipt_only","runs":false}
+  ]
+}

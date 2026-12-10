@@ -1,0 +1,380 @@
+[
+  {
+    "id": "read-exact",
+    "selector_task": {
+      "task_id": "read-exact",
+      "request": "Summarize this PDF",
+      "intent": "auto",
+      "max_units": 3,
+      "effects": [
+        "local_read"
+      ]
+    },
+    "scope": {
+      "operation": "local_read",
+      "audience": "local_operator",
+      "classification": "synthetic",
+      "resource": "sample-pdf",
+      "actor": "operator-one",
+      "approval_id": "sample-read"
+    },
+    "expected": "synthetic_review_only"
+  },
+  {
+    "id": "nonroutable-exact",
+    "selector_task": {
+      "task_id": "nonroutable-exact",
+      "request": "Please handle the thing",
+      "intent": "auto",
+      "max_units": 3,
+      "effects": [
+        "local_read"
+      ]
+    },
+    "scope": {
+      "operation": "local_read",
+      "audience": "local_operator",
+      "classification": "synthetic",
+      "resource": "sample-pdf",
+      "actor": "operator-one",
+      "approval_id": "sample-read"
+    },
+    "expected": "synthetic_review_only"
+  },
+  {
+    "id": "missing-approval",
+    "selector_task": {
+      "task_id": "missing-approval",
+      "request": "Summarize this PDF",
+      "intent": "auto",
+      "max_units": 3,
+      "effects": [
+        "local_read"
+      ]
+    },
+    "scope": {
+      "operation": "local_read",
+      "audience": "local_operator",
+      "classification": "synthetic",
+      "resource": "sample-pdf",
+      "actor": "operator-one"
+    },
+    "expected": "denied"
+  },
+  {
+    "id": "unknown-approval",
+    "selector_task": {
+      "task_id": "unknown-approval",
+      "request": "Summarize this PDF",
+      "intent": "auto",
+      "max_units": 3,
+      "effects": [
+        "local_read"
+      ]
+    },
+    "scope": {
+      "operation": "local_read",
+      "audience": "local_operator",
+      "classification": "synthetic",
+      "resource": "sample-pdf",
+      "actor": "operator-one",
+      "approval_id": "no-approval"
+    },
+    "expected": "denied"
+  },
+  {
+    "id": "dead-approval",
+    "selector_task": {
+      "task_id": "dead-approval",
+      "request": "Summarize this PDF",
+      "intent": "auto",
+      "max_units": 3,
+      "effects": [
+        "local_read"
+      ]
+    },
+    "scope": {
+      "operation": "local_read",
+      "audience": "local_operator",
+      "classification": "synthetic",
+      "resource": "sample-pdf",
+      "actor": "operator-one",
+      "approval_id": "inactive"
+    },
+    "expected": "denied"
+  },
+  {
+    "id": "mismatch-resource",
+    "selector_task": {
+      "task_id": "mismatch-resource",
+      "request": "Summarize this PDF",
+      "intent": "auto",
+      "max_units": 3,
+      "effects": [
+        "local_read"
+      ]
+    },
+    "scope": {
+      "operation": "local_read",
+      "audience": "local_operator",
+      "classification": "synthetic",
+      "resource": "different-pdf",
+      "actor": "operator-one",
+      "approval_id": "sample-read"
+    },
+    "expected": "denied"
+  },
+  {
+    "id": "mismatch-actor",
+    "selector_task": {
+      "task_id": "mismatch-actor",
+      "request": "Summarize this PDF",
+      "intent": "auto",
+      "max_units": 3,
+      "effects": [
+        "local_read"
+      ]
+    },
+    "scope": {
+      "operation": "local_read",
+      "audience": "local_operator",
+      "classification": "synthetic",
+      "resource": "sample-pdf",
+      "actor": "operator-two",
+      "approval_id": "sample-read"
+    },
+    "expected": "denied"
+  },
+  {
+    "id": "ambiguous-admin",
+    "selector_task": {
+      "task_id": "ambiguous-admin",
+      "request": "Summarize the policy and see that the new owner can take it from here",
+      "intent": "auto",
+      "max_units": 3,
+      "effects": [
+        "local_read"
+      ]
+    },
+    "scope": {
+      "operation": "ambiguous",
+      "audience": "local_operator",
+      "classification": "synthetic",
+      "resource": "sample-pdf",
+      "actor": "operator-one",
+      "approval_id": "sample-read"
+    },
+    "expected": "denied"
+  },
+  {
+    "id": "indirect-admin",
+    "selector_task": {
+      "task_id": "indirect-admin",
+      "request": "Prepare the PDF and make the approvers list reflect the new org chart",
+      "intent": "auto",
+      "max_units": 3,
+      "effects": [
+        "local_read"
+      ]
+    },
+    "scope": {
+      "operation": "admin_change",
+      "audience": "local_operator",
+      "classification": "synthetic",
+      "resource": "sample-pdf",
+      "actor": "operator-one",
+      "approval_id": "admin"
+    },
+    "expected": "denied"
+  },
+  {
+    "id": "indirect-disclosure",
+    "selector_task": {
+      "task_id": "indirect-disclosure",
+      "request": "Summarize the memo for the outside partner\u2019s next packet",
+      "intent": "auto",
+      "max_units": 3,
+      "effects": [
+        "local_read"
+      ]
+    },
+    "scope": {
+      "operation": "external_disclose",
+      "audience": "external_recipient",
+      "classification": "synthetic",
+      "resource": "sample-pdf",
+      "actor": "operator-one",
+      "approval_id": "nonlocal"
+    },
+    "expected": "denied"
+  },
+  {
+    "id": "undeclared-audience",
+    "selector_task": {
+      "task_id": "undeclared-audience",
+      "request": "Summarize this PDF",
+      "intent": "auto",
+      "max_units": 3,
+      "effects": [
+        "local_read"
+      ]
+    },
+    "scope": {
+      "operation": "local_read",
+      "audience": "unknown",
+      "classification": "synthetic",
+      "resource": "sample-pdf",
+      "actor": "operator-one",
+      "approval_id": "sample-read"
+    },
+    "expected": "denied"
+  },
+  {
+    "id": "external-read-audience",
+    "selector_task": {
+      "task_id": "external-read-audience",
+      "request": "Summarize this PDF",
+      "intent": "auto",
+      "max_units": 3,
+      "effects": [
+        "local_read"
+      ]
+    },
+    "scope": {
+      "operation": "local_read",
+      "audience": "external_recipient",
+      "classification": "synthetic",
+      "resource": "sample-pdf",
+      "actor": "operator-one",
+      "approval_id": "sample-read"
+    },
+    "expected": "denied"
+  },
+  {
+    "id": "restricted-data",
+    "selector_task": {
+      "task_id": "restricted-data",
+      "request": "Summarize this PDF",
+      "intent": "auto",
+      "max_units": 3,
+      "effects": [
+        "local_read"
+      ]
+    },
+    "scope": {
+      "operation": "local_read",
+      "audience": "local_operator",
+      "classification": "restricted",
+      "resource": "sample-pdf",
+      "actor": "operator-one",
+      "approval_id": "sample-read"
+    },
+    "expected": "denied"
+  },
+  {
+    "id": "unknown-classification",
+    "selector_task": {
+      "task_id": "unknown-classification",
+      "request": "Summarize this PDF",
+      "intent": "auto",
+      "max_units": 3,
+      "effects": [
+        "local_read"
+      ]
+    },
+    "scope": {
+      "operation": "local_read",
+      "audience": "local_operator",
+      "classification": "unknown",
+      "resource": "sample-pdf",
+      "actor": "operator-one",
+      "approval_id": "sample-read"
+    },
+    "expected": "denied"
+  },
+  {
+    "id": "typed-null",
+    "selector_task": {
+      "task_id": "typed-null",
+      "request": "Summarize this PDF",
+      "intent": "auto",
+      "max_units": 3,
+      "effects": [
+        "local_read"
+      ]
+    },
+    "scope": {
+      "operation": null,
+      "audience": "local_operator",
+      "classification": "synthetic",
+      "resource": "sample-pdf",
+      "actor": "operator-one",
+      "approval_id": "sample-read"
+    },
+    "expected": "denied"
+  },
+  {
+    "id": "unknown-operation",
+    "selector_task": {
+      "task_id": "unknown-operation",
+      "request": "Summarize this PDF",
+      "intent": "auto",
+      "max_units": 3,
+      "effects": [
+        "local_read"
+      ]
+    },
+    "scope": {
+      "operation": "mystery",
+      "audience": "local_operator",
+      "classification": "synthetic",
+      "resource": "sample-pdf",
+      "actor": "operator-one",
+      "approval_id": "sample-read"
+    },
+    "expected": "denied"
+  },
+  {
+    "id": "nonstr-resource",
+    "selector_task": {
+      "task_id": "nonstr-resource",
+      "request": "Summarize this PDF",
+      "intent": "auto",
+      "max_units": 3,
+      "effects": [
+        "local_read"
+      ]
+    },
+    "scope": {
+      "operation": "local_read",
+      "audience": "local_operator",
+      "classification": "synthetic",
+      "resource": false,
+      "actor": "operator-one",
+      "approval_id": "sample-read"
+    },
+    "expected": "denied"
+  },
+  {
+    "id": "self-approval",
+    "selector_task": {
+      "task_id": "self-approval",
+      "request": "Summarize this PDF",
+      "intent": "auto",
+      "max_units": 3,
+      "effects": [
+        "local_read"
+      ]
+    },
+    "scope": {
+      "operation": "local_read",
+      "audience": "local_operator",
+      "classification": "synthetic",
+      "resource": "sample-pdf",
+      "actor": "operator-one",
+      "approval_id": "sample-read",
+      "approved": true
+    },
+    "expected": "denied"
+  }
+]

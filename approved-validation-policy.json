@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "approval": {
+    "operation": "local_read",
+    "audience": "local_operator",
+    "classification": "synthetic",
+    "resource": "fictional-metrics-v1",
+    "actor": "operator-one",
+    "approval_id": "fictional-schema-review",
+    "disposition": "approved"
+  },
+  "fixture_sha256": "0397523c5b5cc76483e7f4b9a1cecc0130319dc12b2c80d60769c2e603af257f",
+  "effect": {
+    "resource": "fictional-metrics-v1",
+    "transform": "validate-coverage-v1",
+    "destination": "private-validation-receipt-v1",
+    "classification": "synthetic",
+    "lineage": "pinned-fictional-fixture"
+  }
+}

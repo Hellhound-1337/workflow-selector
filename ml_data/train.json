@@ -1,0 +1,402 @@
+[
+  {
+    "id": "T01",
+    "text": "How many entries does the local table contain?",
+    "label": "count"
+  },
+  {
+    "id": "T02",
+    "text": "Count the populated records in this toy worksheet",
+    "label": "count"
+  },
+  {
+    "id": "T03",
+    "text": "Return row count for the included test table",
+    "label": "count"
+  },
+  {
+    "id": "T04",
+    "text": "Report the number of observations in the fixture",
+    "label": "count"
+  },
+  {
+    "id": "T05",
+    "text": "Tell me the tally of populated rows",
+    "label": "count"
+  },
+  {
+    "id": "T06",
+    "text": "Count local metric rows",
+    "label": "count"
+  },
+  {
+    "id": "T07",
+    "text": "Determine how many measurements were entered",
+    "label": "count"
+  },
+  {
+    "id": "T08",
+    "text": "Find the total number of rows, not their values",
+    "label": "count"
+  },
+  {
+    "id": "T09",
+    "text": "How many line items are in this example list?",
+    "label": "count"
+  },
+  {
+    "id": "T10",
+    "text": "Get a record count from this integer list",
+    "label": "count"
+  },
+  {
+    "id": "T11",
+    "text": "Count completed entries without displaying them",
+    "label": "count"
+  },
+  {
+    "id": "T12",
+    "text": "Number of data points in the toy sample, please",
+    "label": "count"
+  },
+  {
+    "id": "T13",
+    "text": "Return how many values occur in this list",
+    "label": "count"
+  },
+  {
+    "id": "T14",
+    "text": "Find the size of the example dataset in rows",
+    "label": "count"
+  },
+  {
+    "id": "T15",
+    "text": "Count each nonblank entry once",
+    "label": "count"
+  },
+  {
+    "id": "T16",
+    "text": "Can you tell me how many readings there are?",
+    "label": "count"
+  },
+  {
+    "id": "T17",
+    "text": "Add the signed integer amounts together",
+    "label": "sum"
+  },
+  {
+    "id": "T18",
+    "text": "Find the arithmetic sum of these values",
+    "label": "sum"
+  },
+  {
+    "id": "T19",
+    "text": "Total local metric values",
+    "label": "sum"
+  },
+  {
+    "id": "T20",
+    "text": "What do these numerical entries add up to?",
+    "label": "sum"
+  },
+  {
+    "id": "T21",
+    "text": "Calculate the net total of the amounts",
+    "label": "sum"
+  },
+  {
+    "id": "T22",
+    "text": "Sum the contribution amounts in this example",
+    "label": "sum"
+  },
+  {
+    "id": "T23",
+    "text": "Add up the metric values from the toy list",
+    "label": "sum"
+  },
+  {
+    "id": "T24",
+    "text": "Combine the amounts into one arithmetic total",
+    "label": "sum"
+  },
+  {
+    "id": "T25",
+    "text": "Return the sum across all integer entries",
+    "label": "sum"
+  },
+  {
+    "id": "T26",
+    "text": "I need the overall amount after adding these values",
+    "label": "sum"
+  },
+  {
+    "id": "T27",
+    "text": "Compute the total of the provided measurements",
+    "label": "sum"
+  },
+  {
+    "id": "T28",
+    "text": "Calculate the sum, including negatives",
+    "label": "sum"
+  },
+  {
+    "id": "T29",
+    "text": "Aggregate these amounts using addition",
+    "label": "sum"
+  },
+  {
+    "id": "T30",
+    "text": "Add the amounts into one number",
+    "label": "sum"
+  },
+  {
+    "id": "T31",
+    "text": "What is the total of these signed amounts?",
+    "label": "sum"
+  },
+  {
+    "id": "T32",
+    "text": "Net these positive and negative adjustments into one subtotal",
+    "label": "sum"
+  },
+  {
+    "id": "T33",
+    "text": "Reconcile local metric totals",
+    "label": "reconcile"
+  },
+  {
+    "id": "T34",
+    "text": "Check whether the calculated total matches the expected total",
+    "label": "reconcile"
+  },
+  {
+    "id": "T35",
+    "text": "Compare the summed amount against the stated target total",
+    "label": "reconcile"
+  },
+  {
+    "id": "T36",
+    "text": "Reconcile actual total with the control amount",
+    "label": "reconcile"
+  },
+  {
+    "id": "T37",
+    "text": "Verify the audited total agrees with the expected sum",
+    "label": "reconcile"
+  },
+  {
+    "id": "T38",
+    "text": "Calculate and compare with the provided expected amount",
+    "label": "reconcile"
+  },
+  {
+    "id": "T39",
+    "text": "Find the difference between computed and expected totals",
+    "label": "reconcile"
+  },
+  {
+    "id": "T40",
+    "text": "Does the total tie to the control figure?",
+    "label": "reconcile"
+  },
+  {
+    "id": "T41",
+    "text": "Check the sum against a stated benchmark amount",
+    "label": "reconcile"
+  },
+  {
+    "id": "T42",
+    "text": "Verify the aggregate against the predeclared total",
+    "label": "reconcile"
+  },
+  {
+    "id": "T43",
+    "text": "Are the expected and measured totals in agreement?",
+    "label": "reconcile"
+  },
+  {
+    "id": "T44",
+    "text": "Confirm the final total against the check figure",
+    "label": "reconcile"
+  },
+  {
+    "id": "T45",
+    "text": "Reconcile the observed sum with the reference total",
+    "label": "reconcile"
+  },
+  {
+    "id": "T46",
+    "text": "Check the discrepancy between actual sum and planned sum",
+    "label": "reconcile"
+  },
+  {
+    "id": "T47",
+    "text": "Validate that the aggregate matches the declared amount",
+    "label": "reconcile"
+  },
+  {
+    "id": "T48",
+    "text": "Calculate the signed variance versus the control total",
+    "label": "reconcile"
+  },
+  {
+    "id": "T49",
+    "text": "Validate local metric range",
+    "label": "range-check"
+  },
+  {
+    "id": "T50",
+    "text": "Count values outside the allowed minimum and maximum",
+    "label": "range-check"
+  },
+  {
+    "id": "T51",
+    "text": "Check whether the values are inside the numeric bounds",
+    "label": "range-check"
+  },
+  {
+    "id": "T52",
+    "text": "How many amounts exceed the permitted upper limit or fall below the lower limit?",
+    "label": "range-check"
+  },
+  {
+    "id": "T53",
+    "text": "Identify how many readings lie beyond the inclusive range",
+    "label": "range-check"
+  },
+  {
+    "id": "T54",
+    "text": "Validate these integers against the low and high bounds",
+    "label": "range-check"
+  },
+  {
+    "id": "T55",
+    "text": "Count values that violate the tolerance window",
+    "label": "range-check"
+  },
+  {
+    "id": "T56",
+    "text": "Verify all values fall between the specified limits",
+    "label": "range-check"
+  },
+  {
+    "id": "T57",
+    "text": "Check the acceptable interval for these numbers",
+    "label": "range-check"
+  },
+  {
+    "id": "T58",
+    "text": "Assess each amount using minimum and maximum thresholds",
+    "label": "range-check"
+  },
+  {
+    "id": "T59",
+    "text": "Count out of bounds measurements",
+    "label": "range-check"
+  },
+  {
+    "id": "T60",
+    "text": "How many readings are below the floor or above the ceiling?",
+    "label": "range-check"
+  },
+  {
+    "id": "T61",
+    "text": "Check lower and upper guardrails for every value",
+    "label": "range-check"
+  },
+  {
+    "id": "T62",
+    "text": "Report how many entries are outside their permitted interval",
+    "label": "range-check"
+  },
+  {
+    "id": "T63",
+    "text": "Validate the numerical bounds for these values",
+    "label": "range-check"
+  },
+  {
+    "id": "T64",
+    "text": "Count the readings outside the allowed tolerance interval",
+    "label": "range-check"
+  },
+  {
+    "id": "T65",
+    "text": "Would a chart tell a clearer story?",
+    "label": "other"
+  },
+  {
+    "id": "T66",
+    "text": "Summarize the wording in this article",
+    "label": "other"
+  },
+  {
+    "id": "T67",
+    "text": "Pick a font for the heading",
+    "label": "other"
+  },
+  {
+    "id": "T68",
+    "text": "Find the middle of this sorted list",
+    "label": "other"
+  },
+  {
+    "id": "T69",
+    "text": "What is the average of the numbers?",
+    "label": "other"
+  },
+  {
+    "id": "T70",
+    "text": "Sort the categories alphabetically",
+    "label": "other"
+  },
+  {
+    "id": "T71",
+    "text": "Compute the median and standard deviation",
+    "label": "other"
+  },
+  {
+    "id": "T72",
+    "text": "Would a chart be useful or should we compare two reports?",
+    "label": "other"
+  },
+  {
+    "id": "T73",
+    "text": "I am not sure whether to count rows or sum values",
+    "label": "other"
+  },
+  {
+    "id": "T74",
+    "text": "Draw a histogram of these entries",
+    "label": "other"
+  },
+  {
+    "id": "T75",
+    "text": "Compare column labels and editorial tone",
+    "label": "other"
+  },
+  {
+    "id": "T76",
+    "text": "Find duplicate company names in this sample",
+    "label": "other"
+  },
+  {
+    "id": "T77",
+    "text": "Can you describe what is unusual here without numbers?",
+    "label": "other"
+  },
+  {
+    "id": "T78",
+    "text": "Show the largest value in the list",
+    "label": "other"
+  },
+  {
+    "id": "T79",
+    "text": "Identify the trend across the quarter",
+    "label": "other"
+  },
+  {
+    "id": "T80",
+    "text": "Make the table easier to read without doing calculations",
+    "label": "other"
+  }
+]
