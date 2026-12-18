@@ -26,9 +26,7 @@ On the small recorded held set, advice alone scored 4/5 while the independent de
 
 - [attended_selector.py](attended_selector.py)
 
-## Visual evidence
-
-No screenshot is bundled with this review snapshot. The professional case study retains the existing labeled visual evidence.
+## Case study
 
 [Professional case study: decisions, findings and limits](https://app.notion.com/p/43298b9d180981e781bbd0cc60107b72)
 
