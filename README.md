@@ -1,6 +1,6 @@
 # Workflow Selector
 
-Review an AI recommendation while scope, budget, and consent stay under independent controls.
+A recommendation is not authority to act. Review an AI recommendation while independent controls enforce scope, budget and consent.
 
 ## Run locally
 
@@ -28,8 +28,8 @@ On the small recorded held set, advice alone scored 4/5 while the independent de
 
 ## Case study
 
-[Professional case study: decisions, findings and limits](https://app.notion.com/p/43298b9d180981e781bbd0cc60107b72)
+[Portfolio case index](https://app.notion.com/p/43d98b9d1809817ba545c5c5d28013b0)
 
 ## Sources and redistribution
 
-Private review snapshot; no public distribution license is granted here.
+Portfolio demonstration. Copyright remains with the author; no public reuse license has been granted. See source notices for third-party data.
